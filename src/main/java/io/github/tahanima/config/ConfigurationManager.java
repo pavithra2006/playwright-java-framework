@@ -6,7 +6,7 @@ import org.aeonbits.owner.ConfigCache;
  * @author tahanima
  */
 public final class ConfigurationManager {
-
+//test
     private ConfigurationManager() {}
 
     public static Configuration config() {
